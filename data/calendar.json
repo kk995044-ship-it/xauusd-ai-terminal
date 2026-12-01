@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:04:51.685Z",
+  "generatedAt": "2026-12-01T16:10:03.269Z",
   "source": "Forex Factory / Fair Economy",
   "events": [
     {
@@ -75,8 +75,8 @@
       "Source": "Forex Factory / Fair Economy"
     },
     {
-      "CalendarId": "USD-2026-12-01T10:10:00-05:00-RCM/TIPP Economic Optimism",
-      "Date": "2026-12-01T10:10:00-05:00",
+      "CalendarId": "USD-2026-12-01T10:02:00-05:00-RCM/TIPP Economic Optimism",
+      "Date": "2026-12-01T10:02:00-05:00",
       "Country": "USD",
       "Event": "RCM/TIPP Economic Optimism",
       "Category": "Economic Calendar",
